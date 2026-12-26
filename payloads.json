@@ -1,0 +1,41 @@
+{
+  "name": "My PS5 14.xx payloads",
+  "payloads": [
+    {
+      "name": "kstuff-ng 14.xx (Fenix46)",
+      "filename": "kstuff-ng-14xx.elf",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
+      "version": "v0.1.4",
+      "description": "https://github.com/Fenix46/kstuff-ng-14.xx",
+      "category": "Kernel",
+      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9"
+    },
+    {
+      "name": "ElNino Autoloader (amrly02)",
+      "filename": "elnino-autoloader-amrly02.elf",
+      "url": "https://github.com/amrly02/elnino-autoloader/releases/download/v1.0/elnino-autoloader-installer_v1.0.elf",
+      "version": "v1.0",
+      "description": "https://github.com/amrly02/elnino-autoloader",
+      "category": "Loaders",
+      "checksum": "d8a896f624f47184c7f614ea5c4341498b66f651d9db1799daa9c09412413d71"
+    },
+    {
+      "name": "ElNino Autoloader (eymenhuda)",
+      "filename": "elnino-autoloader-eymenhuda.elf",
+      "url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+      "version": "elnino-v1.0.6",
+      "description": "https://github.com/eymenhuda/elnino-autoloader",
+      "category": "Loaders",
+      "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7"
+    },
+    {
+      "name": "PS5 14.xx Host (Edigax)",
+      "filename": "ps5-14xx-host-edigax.elf",
+      "url": "https://github.com/Edigax/ps5-14xx-host/releases/download/ps5-14xx-host-v1.0.8/ps5-14xx-webkit-autoloader-v1.0.8.elf",
+      "version": "ps5-14xx-host-v1.0.8",
+      "description": "https://github.com/Edigax/ps5-14xx-host",
+      "category": "Loaders",
+      "checksum": "1f68e40fbb357f2f38ac158fc110ee1d5ed78d74636c6891e6c9ceb83e27609a"
+    }
+  ]
+}
