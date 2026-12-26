@@ -1,0 +1,22 @@
+name: Update payloads.json
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add payloads.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update payloads"
+          git push
