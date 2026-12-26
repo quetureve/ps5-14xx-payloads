@@ -4,11 +4,11 @@
     {
       "name": "kstuff-ng 14.xx (Fenix46)",
       "filename": "kstuff-ng-14xx.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
-      "version": "v0.1.4",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf",
+      "version": "v0.1.5",
       "description": "https://github.com/Fenix46/kstuff-ng-14.xx",
       "category": "Kernel",
-      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9"
+      "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2"
     },
     {
       "name": "ElNino Autoloader (amrly02)",
