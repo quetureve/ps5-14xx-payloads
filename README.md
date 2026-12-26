@@ -1,4 +1,4 @@
-# Свой каталог PS5 14.xx для Payload Manager
+# Каталог PS5 14.xx для Payload Manager
 
 GitHub Actions раз в час проверяет релизы и пересобирает `payloads.json`.
 Payload Manager берёт из него версии и ссылки на файлы.
