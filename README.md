@@ -8,6 +8,7 @@ Payload Manager берёт из него версии и ссылки на фа�
 | Репозиторий | Что это |
 |---|---|
 | Fenix46/kstuff-ng-14.xx | kstuff для 14.xx |
+| Pharaoh2k/kstuff-ng-p2k | kstuff для 14.xx |
 | amrly02/elnino-autoloader | загрузчик ElNino |
 | eymenhuda/elnino-autoloader | загрузчик ElNino |
 | Edigax/ps5-14xx-host | хост и загрузчик 14.xx |
