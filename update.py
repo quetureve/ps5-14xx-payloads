@@ -3,6 +3,7 @@ import hashlib, json, os, re, urllib.request
 # (репозиторий GitHub, имя в менеджере, имя файла на PS5 без расширения, категория)
 SOURCES = [
     ("Fenix46/kstuff-ng-14.xx", "kstuff-ng 14.xx (Fenix46)", "kstuff-ng-14xx", "Kernel"),
+    ("Pharaoh2k/kstuff-ng-p2k", "kstuff-ng-p2k (Pharaoh2k)", "kstuff-ng-p2k", "Kernel"),
     ("amrly02/elnino-autoloader", "ElNino Autoloader (amrly02)", "elnino-autoloader-amrly02", "Loaders"),
     ("eymenhuda/elnino-autoloader", "ElNino Autoloader (eymenhuda)", "elnino-autoloader-eymenhuda", "Loaders"),
     ("Edigax/ps5-14xx-host", "PS5 14.xx Host (Edigax)", "ps5-14xx-host-edigax", "Loaders"),
