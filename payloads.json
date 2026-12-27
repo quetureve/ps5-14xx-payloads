@@ -11,6 +11,15 @@
       "checksum": "d9fed3a5a854c1b8a4dc24e5ad69e7fe4b33e60bda374d710b49d60f53dc74b9"
     },
     {
+      "name": "kstuff-ng-p2k (Pharaoh2k)",
+      "filename": "kstuff-ng-p2k.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.1/kstuff-ng-p2k-1.06.1.elf",
+      "version": "v1.06-p2k.1",
+      "description": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "category": "Kernel",
+      "checksum": "1f534836ca24a13cd904f239e2c197313e72277a782441e849c74e952f722b76"
+    },
+    {
       "name": "ElNino Autoloader (amrly02)",
       "filename": "elnino-autoloader-amrly02.elf",
       "url": "https://github.com/amrly02/elnino-autoloader/releases/download/v1.0/elnino-autoloader-installer_v1.0.elf",
