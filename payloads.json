@@ -4,20 +4,20 @@
     {
       "name": "kstuff-ng 14.xx (Fenix46)",
       "filename": "kstuff-ng-14xx.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.6/kstuff.elf",
-      "version": "v0.1.6",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.7/kstuff.elf",
+      "version": "v0.1.7",
       "description": "https://github.com/Fenix46/kstuff-ng-14.xx",
       "category": "Kernel",
-      "checksum": "d9fed3a5a854c1b8a4dc24e5ad69e7fe4b33e60bda374d710b49d60f53dc74b9"
+      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da"
     },
     {
       "name": "kstuff-ng-p2k (Pharaoh2k)",
       "filename": "kstuff-ng-p2k.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.1/kstuff-ng-p2k-1.06.1.elf",
-      "version": "v1.06-p2k.1",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.2/kstuff-ng-p2k-1.06.2.elf",
+      "version": "v1.06-p2k.2",
       "description": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
       "category": "Kernel",
-      "checksum": "1f534836ca24a13cd904f239e2c197313e72277a782441e849c74e952f722b76"
+      "checksum": "defa79131e9d90c3c09c747daf3b88ed976950625d74d81c13cb1dc1681a94ca"
     },
     {
       "name": "ElNino Autoloader (amrly02)",
@@ -38,13 +38,22 @@
       "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81"
     },
     {
-      "name": "PS5 14.xx Host (Edigax)",
-      "filename": "ps5-14xx-host-edigax.elf",
-      "url": "https://github.com/Edigax/ps5-14xx-host/releases/download/ps5-14xx-host-v1.0.8/ps5-14xx-webkit-autoloader-v1.0.8.elf",
-      "version": "ps5-14xx-host-v1.0.8",
+      "name": "PS5 14.xx Host (Edigax): kstuff-14xx",
+      "filename": "ps5-14xx-host-edigax-kstuff-14xx.elf",
+      "url": "https://github.com/Edigax/ps5-14xx-host/releases/download/ps5-14xx-host-v1.0.9/kstuff-14xx-v0.1.7.elf",
+      "version": "ps5-14xx-host-v1.0.9",
       "description": "https://github.com/Edigax/ps5-14xx-host",
       "category": "Loaders",
-      "checksum": "1f68e40fbb357f2f38ac158fc110ee1d5ed78d74636c6891e6c9ceb83e27609a"
+      "checksum": "f5d7b79fa77aea4f26bdd1396c2c3013f3316b9737ade499bba3ec4a121429da"
+    },
+    {
+      "name": "PS5 14.xx Host (Edigax): ps5-14xx-webkit-autoloader",
+      "filename": "ps5-14xx-host-edigax-ps5-14xx-webkit-autoloader.elf",
+      "url": "https://github.com/Edigax/ps5-14xx-host/releases/download/ps5-14xx-host-v1.0.9/ps5-14xx-webkit-autoloader-v1.0.9.elf",
+      "version": "ps5-14xx-host-v1.0.9",
+      "description": "https://github.com/Edigax/ps5-14xx-host",
+      "category": "Loaders",
+      "checksum": "ea5918e34ac8d13e1fe94c95e01f78d335d0662361201b936b2f65248c24bcdd"
     }
   ]
 }
