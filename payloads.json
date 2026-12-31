@@ -11,13 +11,22 @@
       "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
     },
     {
-      "name": "kstuff-ng-p2k (Pharaoh2k)",
-      "filename": "kstuff-ng-p2k.elf",
-      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.3/kstuff-ng-p2k-1.06.3.elf",
-      "version": "v1.06-p2k.3",
+      "name": "kstuff-ng-p2k (Pharaoh2k): kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k-kstuff-ng-p2k.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "version": "v1.06-p2k.4",
       "description": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
       "category": "Kernel",
-      "checksum": "1d159290460f1701d7f35a5871ed5e28db05f7d7f0705471a773aa7a2da05a3d"
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+    },
+    {
+      "name": "kstuff-ng-p2k (Pharaoh2k): kstuff",
+      "filename": "kstuff-ng-p2k-kstuff.elf",
+      "url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff.elf",
+      "version": "v1.06-p2k.4",
+      "description": "https://github.com/Pharaoh2k/kstuff-ng-p2k",
+      "category": "Kernel",
+      "checksum": "0e1b1097e49b51db41ab5c0ecfa62b7b36c64f1e89eca4a83be5c038034e3b31"
     },
     {
       "name": "ElNino Autoloader (amrly02)",
