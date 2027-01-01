@@ -4,11 +4,11 @@
     {
       "name": "kstuff-ng 14.xx (Fenix46)",
       "filename": "kstuff-ng-14xx.elf",
-      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.9/kstuff.elf",
-      "version": "v0.1.9",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+      "version": "v0.2.0",
       "description": "https://github.com/Fenix46/kstuff-ng-14.xx",
       "category": "Kernel",
-      "checksum": "c5bcd8141fb73ff896644a597ef502380f4c5a3631ca7032f7b27b13a111117b"
+      "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68"
     },
     {
       "name": "kstuff-ng-p2k (Pharaoh2k)",
